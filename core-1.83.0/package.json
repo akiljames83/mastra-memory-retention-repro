@@ -1,0 +1,16 @@
+{
+  "name": "mastra-slow-subscriber-repro",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "repro": "node --expose-gc repro.mjs"
+  },
+  "dependencies": {
+    "@mastra/core": "1.83.0",
+    "@mastra/memory": "1.38.0",
+    "@mastra/redis-streams": "0.6.3",
+    "ai": "7.0.154",
+    "redis": "5.12.1",
+    "zod": "4.6.7"
+  }
+}

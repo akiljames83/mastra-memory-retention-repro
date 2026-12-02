@@ -1,0 +1,3 @@
+{"slowSubscribers":0,"modelCalls":8,"healthyDeltas":2048,"producerStatus":"success","outputMiB":8,"savedMiB":8,"saveTrims":8,"redisEntriesAfterRun":0,"heapBeforeMiB":62.49,"heapAfterMiB":194.24,"heapGrowthMiB":131.75}
+{"slowSubscribers":8,"modelCalls":8,"healthyDeltas":2048,"producerStatus":"success","outputMiB":8,"savedMiB":8,"saveTrims":8,"redisEntriesAfterRun":0,"heapBeforeMiB":62.64,"heapAfterMiB":625.48,"heapGrowthMiB":562.84}
+{"extraRetainedHeapMiB":431.09}
